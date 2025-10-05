@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gq"
+version = "0.1.0"
+description = "Lightweight JSON query tool like jg"
+authors = [{ name = "Gowtham" }]
+dependencies = []
+
+[project.scripts]
+gq = "gq.cli:main"
